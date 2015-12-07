@@ -16,6 +16,10 @@
 　　ユーザ認証(仮登録・本登録等)が使えるようになる
 * [websocket-rails](https://github.com/websocket-rails/websocket-rails)：
 　　サーバへの送受信が可能になりリアルタイムな動きが使えるようになる
+* [typus](https://github.com/typus/typus)：
+　　管理画面を作成出来る
+* [typus_lang](https://github.com/baban/typus_lang)
+　　gemではないがtypusを日本語化にする
 * [annotate](https://github.com/ctran/annotate_models)：
 　　schemaをmodelに書き出してくれる
 * [thin](https://github.com/macournoyer/thin)：
@@ -34,6 +38,7 @@
 　　パスワードの暗号化(基本でコメントとして導入されているからコメントアウト)
 * [faker](https://github.com/stympy/faker)：
 　　ダミーデータを生成してくれる
+
 
 
 # 開発してみて
