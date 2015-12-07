@@ -32,6 +32,8 @@
 　　Heroku で Rails 4 を動かす
 * [bcrypt](https://github.com/codahale/bcrypt-ruby)：
 　　パスワードの暗号化(基本でコメントとして導入されているからコメントアウト)
+* [faker](https://github.com/stympy/faker)：
+　　ダミーデータを生成してくれる
 
 
 # 開発してみて
