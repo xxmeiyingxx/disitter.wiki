@@ -14,6 +14,10 @@ Railsのテキストで勉強した『Depot』というWebアプリ開発をそ�
 
 
 # 導入gem紹介
+* [devise](https://github.com/plataformatec/devise)：
+　　ユーザ認証(仮登録・本登録等)が使えるようになる
+* [websocket-rails](https://github.com/websocket-rails/websocket-rails)：
+　　サーバへの送受信が可能になりリアルタイムな動きが使えるようになる
 * [annotate](https://github.com/ctran/annotate_models)：
 　　schemaをmodelに書き出してくれる
 * [thin](https://github.com/macournoyer/thin)：
@@ -30,10 +34,7 @@ Railsのテキストで勉強した『Depot』というWebアプリ開発をそ�
 　　Heroku で Rails 4 を動かす
 * [bcrypt](https://github.com/codahale/bcrypt-ruby)：
 　　パスワードの暗号化(基本でコメントとして導入されているからコメントアウト)
-* [devise](https://github.com/plataformatec/devise)：
-　　ユーザ認証(仮登録・本登録等)が使えるようになる
-* [websocket-rails](https://github.com/websocket-rails/websocket-rails)：
-　　サーバへの送受信が可能になりリアルタイムな動きが使えるようになる
+
 
 # 開発してみて
 
